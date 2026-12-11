@@ -3,12 +3,13 @@ from guerrier import Guerrier
 from magicien import Magicien
 
 print("avec Conan")
-conan = Guerrier("Conan", 40, 6)
+conan = Guerrier("Conan", 50, 6)
 conan.subir_degats(5)
-if conan.get_pv() != 37 :       # l'armure a absorbé 2 dégâts
+if conan.get_pv() != 47 :
+    print(conan.get_pv())       # l'armure a absorbé 2 dégâts
     print("KO")
 conan.subir_degats(1)
-if conan.get_pv() != 37 :       # l'armure a tout absorbé 
+if conan.get_pv() != 47 :       # l'armure a tout absorbé 
     print("KO")
 conan.subir_degats(100)
 if conan.get_pv() != 0 :        # pas de PV négatifs
