@@ -15,8 +15,31 @@ def combat(heros: Personnage, monstre: Personnage) -> bool:
         Gobelin inflige 3 dégâts - 2 bloqués par l'armure = 1 PV perdus -> Conan (39/40 PV)
     (isinstance(heros, Guerrier) dit si le héros est un Guerrier ; get_armure() donne son armure)."""
     print(f"*** {heros} affronte {monstre} ! ***")
+    
+    while heros._pv> 0 and monstre._pv > 0:
+        # Attaque
+        degats = heros.attaquer()
+        monstre.subir_degats(degats)
+        print(f"{heros} inflige", degats, f"dégats, il reste {monstre._pv} PV au {monstre}")
+        if monstre._pv >0:
+            riposte = monstre.attaquer()
+            heros.subir_degats(riposte)
+            if isinstance(heros, Guerrier):
+                print(f"{monstre} inflige", riposte, f" dégats, {heros.get_armure()} bloqués par l'armure, il reste {heros._pv} PV au {heros}")
+            else :
+                print(f"{monstre} inflige", riposte, f" dégats, il reste {heros._pv} PV au {heros}")
+            if heros._pv <= 0 :
+                print(f"{heros} est mort")
+                return False
+        else :
+            print(f"{monstre} est mort")
+            return True
+    
+
+
+
     # À COMPLÉTER
-    pass
+    
 
 
 def entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, int]) -> bool:

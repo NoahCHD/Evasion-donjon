@@ -3,6 +3,7 @@ from guerrier import Guerrier
 from magicien import Magicien
 from archer import Archer
 from monstre import Monstre
+from jeu import combat
 
 print("avec Conan")
 conan = Guerrier("Conan", 50, 6)
@@ -31,6 +32,14 @@ merlin.boire_potion()
 if merlin.get_mana() != 12:
     print("KO")
 
+print("test du combat")
+heros_test = Magicien("Heros", 10, 5)
+monstre_test = Monstre("Gobelin ", 15, 4, 4)
+resultat = combat(heros_test, monstre_test)
+assert resultat is True
+assert monstre_test.get_pv() == 0
+assert heros_test.get_pv() == 2
+print("Combat : OK")
 '''
 print("avec Robin")
 robin = Archer("Robin", 40, 1.0, 1)
@@ -45,12 +54,9 @@ if robin.attaquer() != 2:
 '''
 print("avec un monstre")
 monstre = Monstre("Gobelin", 10, 1, 4)
-
 if monstre.get_pv() != 10:
     print("KO")
-
 if monstre.get_degats_max() != 4:
-
     print("KO")
 
 
