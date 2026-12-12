@@ -17,14 +17,23 @@ class Magicien(Personnage):
         pass
 
     def attaquer(self) -> int:
-        # À COMPLÉTER
+        if self._mana < 5:
+            degats = 2
+            print("coup de  bâton")
+        else :
+            degats = 12
+            print("boule de feu")
+        return degats
+            # À COMPLÉTER
         pass
 
     def boire_potion(self) -> None:
-        # À COMPLÉTER : comme tout le monde (appeler la méthode du parent)... ET le mana revient au maximum
+        super().boire_potion()
+        self._mana = self._mana_max# À COMPLÉTER : comme tout le monde (appeler la méthode du parent)... ET le mana revient au maximum
         pass
 
     def __str__(self) -> str:
-        # Exemple : "Merlin (30/30 PV) [40 mana]"
+        print(f"{self._nom} : {self._pv}/{self._pv_max} PV et {self._mana} de mana")
+              # Exemple : "Merlin (30/30 PV) [40 mana]"
         # À COMPLÉTER
         pass

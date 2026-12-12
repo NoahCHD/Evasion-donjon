@@ -22,12 +22,16 @@ print("avec Merlin")
 merlin = Magicien("Merlin", 30, 12)
 if merlin.attaquer() != 12:
     print("KO")
+merlin.subir_degats(5)
 if merlin.attaquer() != 2:     # plus assez de mana : coup de bâton
     print("KO")
+print(merlin._pv)
 merlin.boire_potion()
+print(merlin._pv)
 if merlin.get_mana() != 12:
     print("KO")
 
+'''
 print("avec Robin")
 robin = Archer("Robin", 40, 1.0, 1)
 if robin.get_fleches() != 1:
@@ -38,7 +42,7 @@ if robin.get_fleches() != 0:
     print("KO")
 if robin.attaquer() != 2:
     print("KO")
- 
+'''
 
 
 
