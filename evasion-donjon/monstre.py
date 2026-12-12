@@ -7,16 +7,21 @@ class Monstre(Personnage):
     """Un monstre inflige des dégâts aléatoires entre degats_min et degats_max."""
 
     def __init__(self, nom: str, pv: int, degats_min: int, degats_max: int) -> None:
-        # À COMPLÉTER
-        pass
+        super().__init__(nom, pv)       # le parent s'occupe du nom et des PV
+        self._degats_min : int = degats_min
+        self._degats_max : int = degats_max
+        
 
     def get_degats_max(self) -> int:
+        return self._degats_max
         # À COMPLÉTER
-        pass
+        
 
     def attaquer(self) -> int:
+        degats = random.randint(self._degats_min, self._degats_max)
+        return degats
         # À COMPLÉTER : un nombre entier au hasard entre degats_min et degats_max -> random.randint(a, b)
-        pass
+        
 
 
 # Le bestiaire : symbole sur la carte -> (nom, PV, dégâts min, dégâts max)

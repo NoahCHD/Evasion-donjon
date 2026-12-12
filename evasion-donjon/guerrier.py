@@ -18,7 +18,7 @@ class Guerrier(Personnage):
 
     def attaquer(self) -> int:
         degats = self._force
-        
+        return degats
 
     def subir_degats(self, degats: int) -> None:
         degats = max(0, degats - self._armure)  # Réduction des dégâts par l'armure, max(0, ...) jamais négatif
