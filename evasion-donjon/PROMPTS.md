@@ -16,7 +16,7 @@ collé au début de chaque conversation ChatGPT)
 - **Objectif** : Comprendre pourquoi le test du magicien affiche "KO"
 - **Prompt** (copier le prompt exact) :
   ```
-  je viens de voir qu'il y a un problème quand je fais le test le magicien est KO c'est qu'il y a une fonction qui est mal code dans le fichier magicien ?
+  je viens de voir qu'il y a un problème quand je fais le test le magicien est KO c'est qu'il y a une fonction qui est mal codé dans le fichier magicien ?
   ```
 - **Résultat** : L’IA a expliqué que `attaquer()` ne retirait pas de mana après une boule de feu, et a proposé une modification ainsi qu’un ajustement du test
 - **Gardé / rejeté** : Ainsi j'ai modifié la fonction 'attaquer()' pour retirer 5 points de mana à chaque boule de feu.J'ai également ajouté une troisième attaque dans le test pour vérifier que le magicien utilise son coup de bâton lorsqu'il n'a plus assez de mana
@@ -42,6 +42,45 @@ collé au début de chaque conversation ChatGPT)
 
 - **Appris** : J’ai compris que `isinstance()` permet de vérifier si le héros appartient à la classe `Guerrier`.
 ---
+
+## Entrée 1.3 - 2026-12-13 - Fonction entrer_case (auteur : B)
+
+- **Objectif** : Comprendre le fonctionnement de `entrer_case()` et tester les situations où le héros entre dans un mur, rencontre un monstre ou une potion, ou avance dans une case normale.
+
+- **Prompt** (copier le prompt exact) :
+  ```
+  Aide-moi à compléter uniquement la fonction entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, int]) -> bool dans le fichier jeu.py.
+  Ne modifie rien.
+
+  Je veux d'abord une explication simple des étapes à suivre.
+
+  Règles à respecter :
+  - Séparer la ligne et la colonne avec l, c = position.
+  - Récupérer le contenu de la case avec labyrinthe.get_case(l, c).
+  - Si la case est un mur MUR, afficher « Aïe, un mur ! » et retourner False.
+  - Si la case contient un monstre, vérifier si son symbole existe dans le dictionnaire BESTIAIRE.
+  - Pour un monstre :
+    1. créer le monstre avec creer_monstre(case) ;
+    2. appeler combat(heros, monstre) ;
+    3. si le héros gagne, vider la case avec labyrinthe.vider_case(l, c) et retourner True ;
+    4. si le héros perd, ne pas vider la case et retourner False.
+  - Si la case est une potion POTION :
+    1. appeler heros.boire_potion() ;
+    2. vider la case avec labyrinthe.vider_case(l, c) ;
+    3. retourner True.
+  - Pour les autres cases, comme un couloir ou la sortie SORTIE, retourner directement True.
+  - La fonction retourne True si le héros est entré dans la case, sinon False.
+  - Utiliser la signature, les classes et les constantes déjà fournies.
+  - Rester au niveau du cours : utiliser if, elif, else et les méthodes déjà disponibles.
+  ```
+
+- **Résultat** : L'IA a expliqué les étapes de la fonction et détaillé la création du monstre avec `creer_monstre(case)`, puis l'appel à `combat(heros, monstre)`. Elle a aussi proposé des tests pour les différents types de cases et un test où le héros meurt face à un monstre.
+
+- **Gardé / rejeté** : J'ai gardé l'approche qui vérifie le contenu de la case avant d'agir. J'ai également gardé les tests avec un faux labyrinthe pour vérifier que la case est vidée au bon endroit.
+
+- **Vérifié** : Les tests ont été effectués avec succès.
+
+- **Appris** : J'ai appris à utiliser `l` et `c` pour vider la bonne case après un combat gagné ou une potion bue.
 
 ## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
 
