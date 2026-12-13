@@ -23,7 +23,6 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** : J'ai relancé le test et vérifié les dégâts infligés ainsi que le niveau de mana après chaque attaque et après avoir bu une potion
 - **Appris** : J'ai compris comment fonctionne la condition != (différent de), comment vérifier le résultat d'une fonction et pourquoi il faut retirer le mana après chaque boule de feu
 
-
 ## Entrée 1.2 - 2026-12-13 - Fonction Combat (auteur : B)
 
 - **Objectif** :  Comprendre comment compléter la fonction `combat()` dans `jeu.py` pour faire combattre un héros contre un monstre tour par tour.

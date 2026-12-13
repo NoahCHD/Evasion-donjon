@@ -7,6 +7,7 @@ class Monstre(Personnage):
     """Un monstre inflige des dégâts aléatoires entre degats_min et degats_max."""
 
     def __init__(self, nom: str, pv: int, degats_min: int, degats_max: int) -> None:
+<<<<<<< Updated upstream
         super().__init__(nom, pv)       # le parent s'occupe du nom et des PV
         self._degats_min : int = degats_min
         self._degats_max : int = degats_max
@@ -21,6 +22,20 @@ class Monstre(Personnage):
         degats = random.randint(self._degats_min, self._degats_max)
         return degats
         # À COMPLÉTER : un nombre entier au hasard entre degats_min et degats_max -> random.randint(a, b)
+=======
+        super().__init__(nom, pv)
+        self._degats_min: int = degats_min
+        self._degats_max: int = degats_max
+        # À COMPLÉTER
+        
+
+    def get_degats_max(self) -> int:
+        return self._degats_max# À COMPLÉTER
+        
+
+    def attaquer(self) -> int:
+        return random.randint(self._degats_min, self._degats_max)# À COMPLÉTER : un nombre entier au hasard entre degats_min et degats_max -> random.randint(a, b)
+>>>>>>> Stashed changes
         
 
 

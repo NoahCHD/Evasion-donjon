@@ -2,8 +2,12 @@
 from guerrier import Guerrier
 from magicien import Magicien
 from archer import Archer
+<<<<<<< Updated upstream
 from monstre import Monstre
 from jeu import combat, entrer_case
+=======
+from monstre import creer_monstre
+>>>>>>> Stashed changes
 
 print("avec Conan")
 conan = Guerrier("Conan", 50, 6)
@@ -50,6 +54,7 @@ if robin.get_fleches() != 0:
     print("KO")
 if robin.attaquer() != 2:
     print("KO")
+<<<<<<< Updated upstream
 '''
 print("test du combat")
 heros_test = Magicien("Heros", 10, 5)
@@ -71,6 +76,24 @@ class FauxLabyrinthe:
     def vider_case(self, l, c):
         self.case = "."
         self.position_videe = (l, c)
+=======
+ 
+print("avec les monstres")
+monstres_a_tester = [
+    ("G", "Gobelin", 10, 1, 4),
+    ("K", "Squelette", 15, 2, 6),
+    ("D", "Dragon", 35, 4, 9),
+]
+for symbole, nom, pv, degats_min, degats_max in monstres_a_tester:
+    monstre = creer_monstre(symbole)
+    if monstre.get_nom() != nom or monstre.get_pv() != pv:
+        print("KO")
+    if monstre.get_degats_max() != degats_max:
+        print("KO")
+    degats = monstre.attaquer()
+    if degats < degats_min or degats > degats_max:
+        print("KO")
+>>>>>>> Stashed changes
 
 
 print("Test entrer_case : mur")

@@ -14,7 +14,7 @@ class Archer(Personnage):
         pass
 
     def get_fleches(self) -> int:
-        return self._fleches(self._fleches-1) # À COMPLÉTER
+        return self._fleches# À COMPLÉTER
         pass
 
     def attaquer(self) -> int:
