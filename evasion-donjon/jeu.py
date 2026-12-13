@@ -16,7 +16,7 @@ def combat(heros: Personnage, monstre: Personnage) -> bool:
     (isinstance(heros, Guerrier) dit si le héros est un Guerrier ; get_armure() donne son armure)."""
     print(f"*** {heros} affronte {monstre} ! ***")
     
-    while heros._pv> 0 and monstre._pv > 0:
+    while heros._pv > 0 and monstre._pv > 0:
         # Attaque
         degats = heros.attaquer()
         monstre.subir_degats(degats)
