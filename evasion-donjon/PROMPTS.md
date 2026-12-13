@@ -80,7 +80,7 @@ collé au début de chaque conversation ChatGPT)
 
 - **Vérifié** : Les tests ont été effectués avec succès.
 
-- **Appris** : J'ai appris à utiliser `l` et `c` pour vider la bonne case après un combat gagné ou une potion bue.
+- **Appris** : Je n’ai rien appris de nouveau pendant cet échange.
 
 ## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
 
