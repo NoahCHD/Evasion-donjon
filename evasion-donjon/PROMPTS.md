@@ -92,6 +92,18 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** :
 - **Appris** :
 
+## Entrée 1.5 - 2026-12-13 - Boucle de jeu (auteur : A)
+
+- **Objectif** : Compléter la création du héros et la boucle de jeu manuelle dans `main.py`.
+- **Prompt** (copier le prompt exact) :
+  ```
+  donne le reste pour main
+  ```
+- **Résultat** : Implémentation de `choisir_heros()` et `jouer()` : choix du héros, affichage de la vue et des PV, déplacement, sortie, victoire et défaite. Correction de l’invite de saisie du nom.
+- **Gardé / rejeté** :
+- **Vérifié** :
+- **Appris** :
+
 ## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
 
 - **Ce que j'ai codé moi-même** :
