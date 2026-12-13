@@ -4,7 +4,7 @@ import time
 from personnage import Personnage
 from guerrier import Guerrier
 from monstre import BESTIAIRE, creer_monstre
-from labyrinthe import Labyrinthe, MUR, POTION
+from labyrinthe import Labyrinthe, MUR, POTION, SORTIE, VIDE
 
 
 def combat(heros: Personnage, monstre: Personnage) -> bool:
@@ -52,4 +52,24 @@ def entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, 
     l, c = position
     case = labyrinthe.get_case(l, c)
     # À COMPLÉTER
-    pass
+    if case == MUR :
+        print("Aïe, un mur !")
+        return False
+    if case in BESTIAIRE:
+        monstre = creer_monstre(case)
+        victoire = combat(heros, monstre)
+        if victoire is True:
+            labyrinthe.vider_case(l, c)
+            return True
+        else:
+            return False
+    if case == POTION:
+        heros.boire_potion()
+        labyrinthe.vider_case(l, c)
+        return True
+    if case == SORTIE or case == VIDE :
+        return True
+    
+
+
+
