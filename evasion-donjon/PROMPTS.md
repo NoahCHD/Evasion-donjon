@@ -81,6 +81,17 @@ collé au début de chaque conversation ChatGPT)
 
 - **Appris** : Je n’ai rien appris de nouveau pendant cet échange.
 
+## Entrée 1.4 - 2026-12-13 - Méthodes du labyrinthe (auteur : A)
+
+- **Objectif** : Compléter les méthodes restantes du labyrinthe pour l’étape 2.
+- **Prompt** (copier le prompt exact) :
+  ```
+  ```
+- **Résultat** : Complétion de `vider_case()`, `decrire()` et `afficher()` dans `labyrinthe.py`. `voisins()` du jalon 2 est restée inchangée. Les vérifications ciblées de l’étape 2 et la syntaxe ont été testées.
+- **Gardé / rejeté** :
+- **Vérifié** :
+- **Appris** :
+
 ## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
 
 - **Ce que j'ai codé moi-même** :
