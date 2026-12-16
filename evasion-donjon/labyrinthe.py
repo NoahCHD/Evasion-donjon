@@ -87,5 +87,9 @@ class Labyrinthe:
 
     def voisins(self, position: tuple[int, int]) -> list[tuple[int, int]]:
         """Les cases voisines (nord, sud, ouest, est) qui ne sont pas des murs."""
-        # À COMPLÉTER au jalon 2
-        pass
+        ligne, colonne = position
+        voisins = []
+        for nom , delta_ligne, delta_colonne in DIRECTIONS.values():
+            if self.get_case(ligne + delta_ligne, colonne + delta_colonne) != MUR :
+                    voisins.append((ligne + delta_ligne, colonne + delta_colonne))
+        return voisins
