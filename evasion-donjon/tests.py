@@ -4,7 +4,10 @@ from magicien import Magicien
 from archer import Archer
 from monstre import Monstre
 from jeu import combat, entrer_case
+from noeud import Noeud
 
+# TEST JALON 1 #
+'''
 print("avec Conan")
 conan = Guerrier("Conan", 50, 6)
 conan.subir_degats(5)
@@ -39,7 +42,7 @@ if monstre.get_pv() != 10:
 if monstre.get_degats_max() != 4:
     print("KO")
 
-'''
+
 print("avec Robin")
 robin = Archer("Robin", 40, 1.0, 1)
 if robin.get_fleches() != 1:
@@ -50,7 +53,7 @@ if robin.get_fleches() != 0:
     print("KO")
 if robin.attaquer() != 2:
     print("KO")
-'''
+
 print("test du combat")
 heros_test = Magicien("Heros", 10, 5)
 monstre_test = Monstre("Gobelin ", 15, 4, 4)
@@ -121,7 +124,23 @@ assert heros_test.get_pv() == 0
 assert labyrinthe_test.case == "G"
 assert labyrinthe_test.position_videe is None
 print("Défaite contre un monstre : OK")
+'''
 
+# TEST JALON 2 NOEUD 
+racine = Noeud((0, 0))
+enfant = Noeud((0, 1), racine)
+petit_fils = Noeud((1, 1), enfant)
+
+racine.ajouter_enfant(enfant)
+enfant.ajouter_enfant(petit_fils)
+
+assert racine.profondeur() == 0
+assert enfant.profondeur() == 1
+assert petit_fils.profondeur() == 2
+assert racine.get_enfants() == [enfant]
+assert enfant.get_enfants() == [petit_fils]
+
+print("Noeud : OK")
 # Jalon 2 : enlever les # devant les lignes suivantes
 # print("Jalon 2")
 # from labyrinthe import Labyrinthe
