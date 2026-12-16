@@ -21,15 +21,18 @@ class Noeud:
         return self._enfants
 
     def ajouter_enfant(self, enfant: "Noeud") -> None:
+        # Le nœud enfant est ajouté à la liste des successeurs de ce nœud.
         self._enfants.append(enfant)
         
     def profondeur(self) -> int:
         """Nombre de pas depuis la racine : 0 pour la racine, sinon 1 + la profondeur du parent (récursif !)."""
         if Noeud is not self._parent:
             if self._parent is None:
+                # La racine n'a pas de parent : sa profondeur est zéro.
                 resultat = 0
                 return resultat
             else:
+                # Chaque lien vers le parent ajoute un pas à la profondeur.
                 resultat = self._parent.profondeur()
                 return resultat + 1
 

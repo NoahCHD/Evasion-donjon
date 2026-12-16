@@ -35,14 +35,17 @@ class Agent:
         """Parcours en largeur de l'arbre, comme affichage_largeur() au TD9-10, mais au lieu d'afficher
         chaque nœud, on s'arrête au premier nœud qui est sur la SORTIE et on le retourne.
         None si la sortie n'est pas dans l'arbre."""
+        # La file contient les nœuds à visiter dans l'ordre du parcours en largeur.
         file = [racine]
         while file != [] :
+            # On visite le premier nœud ajouté à la file.
             noeud = file.pop(0)
             position = noeud.get_position()
             ligne, colonne = position
             contenu = self._labyrinthe.get_case(ligne, colonne)
             if contenu == SORTIE:
                 return noeud
+            # Les enfants seront visités après les autres nœuds déjà dans la file.
             for enfant in noeud.get_enfants():
                 file.append(enfant)
         return None
@@ -73,10 +76,12 @@ class Agent:
         en affichant toute la carte à chaque pas (time.sleep(pause) pour avoir le temps de voir).
         S'arrête si le héros meurt ou atteint la sortie."""
         position = self._labyrinthe.get_depart()
+        # Le chemin commence au départ : le héros s'y trouve déjà.
         cpt = 1
         while cpt < len(chemin):
             if self._heros.est_vivant():
                 destination = chemin[cpt]
+                # Les règles du jeu décident si le héros peut entrer dans cette case.
                 if entrer_case(self._heros, self._labyrinthe, destination) is True :
                         position = destination
                         l, c = position
@@ -89,6 +94,7 @@ class Agent:
                     return
             else:
                 return
+            # Passe à la prochaine position du chemin.
             cpt += 1
 
         # À COMPLÉTER

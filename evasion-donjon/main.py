@@ -79,12 +79,17 @@ def main() -> None:
     if mode in ("1", "2"):
         jouer(choisir_heros(), labyrinthe, lumiere=(mode == "2"))
     else :
+        # Le mode agent utilise un guerrier et le labyrinthe sélectionné.
         heros = Guerrier("Agent", 40, 6)
         agent = Agent(heros, labyrinthe)
-        chemin = agent.plus_court_chemin()    
-        agent.suivre(chemin, 1)    
-        if heros.est_vivant():
-            print("VICTOIRE !")
+        # On calcule le chemin avant de demander à l'agent de le suivre.
+        chemin = agent.plus_court_chemin()
+        if chemin == []:
+            print("Aucun chemin vers la sortie.")
+        else:
+            agent.suivre(chemin, 1)
+            if heros.est_vivant():
+                print("VICTOIRE !")
 
 
 if __name__ == "__main__":

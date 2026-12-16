@@ -8,19 +8,21 @@ class Monstre(Personnage):
 
     def __init__(self, nom: str, pv: int, degats_min: int, degats_max: int) -> None:
         super().__init__(nom, pv)       # le parent s'occupe du nom et des PV
+        # Ces bornes servent à calculer les dégâts aléatoires de l'attaque.
         self._degats_min : int = degats_min
         self._degats_max : int = degats_max
         
 
     def get_degats_max(self) -> int:
         return self._degats_max
-        # À COMPLÉTER
+       
         
 
     def attaquer(self) -> int:
+        # randint inclut les deux bornes : le monstre peut infliger un nombre aléatoire entre le minimum ou le maximum.
         degats = random.randint(self._degats_min, self._degats_max)
         return degats
-        # À COMPLÉTER : un nombre entier au hasard entre degats_min et degats_max -> random.randint(a, b)
+        
         
 
 

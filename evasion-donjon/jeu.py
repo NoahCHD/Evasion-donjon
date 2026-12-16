@@ -16,12 +16,14 @@ def combat(heros: Personnage, monstre: Personnage) -> bool:
     (isinstance(heros, Guerrier) dit si le héros est un Guerrier ; get_armure() donne son armure)."""
     print(f"*** {heros} affronte {monstre} ! ***")
     
+    # Le combat continue tant que le héros et le monstre sont vivants.
     while heros._pv > 0 and monstre._pv > 0:
-        # Attaque
+        # Le héros attaque en premier.
         degats = heros.attaquer()
         monstre.subir_degats(degats)
         print(f"{heros} inflige", degats, f"dégats, il reste {monstre._pv} PV au {monstre}")
         if monstre._pv >0:
+            # Le monstre riposte seulement s'il a survécu à l'attaque.
             riposte = monstre.attaquer()
             heros.subir_degats(riposte)
             if isinstance(heros, Guerrier):
@@ -53,9 +55,11 @@ def entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, 
     case = labyrinthe.get_case(l, c)
     # À COMPLÉTER
     if case == MUR :
+        # Un mur bloque le déplacement.
         print("Aïe, un mur !")
         return False
     if case in BESTIAIRE:
+        # Le héros doit vaincre le monstre pour entrer dans sa case.
         monstre = creer_monstre(case)
         victoire = combat(heros, monstre)
         if victoire is True:
@@ -64,6 +68,7 @@ def entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, 
         else:
             return False
     if case == POTION:
+        # La potion est consommée dès que le héros entre dans sa case.
         heros.boire_potion()
         labyrinthe.vider_case(l, c)
         return True
