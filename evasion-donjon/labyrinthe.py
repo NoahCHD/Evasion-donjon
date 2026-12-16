@@ -91,5 +91,5 @@ class Labyrinthe:
         voisins = []
         for nom , delta_ligne, delta_colonne in DIRECTIONS.values():
             if self.get_case(ligne + delta_ligne, colonne + delta_colonne) != MUR :
-                    voisins.append((ligne + delta_ligne, colonne + delta_colonne))
+                voisins.append((ligne + delta_ligne, colonne + delta_colonne))
         return voisins

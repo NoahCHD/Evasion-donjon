@@ -20,8 +20,15 @@ class Agent:
         Étape 6 : les cases dont le symbole est dans `eviter` sont traitées comme des murs."""
         racine = Noeud(self._labyrinthe.get_depart())
         deja_dans_arbre: list[tuple[int, int]] = [racine.get_position()]
-        file: list[Noeud] = [racine]          # la file du TD9-10 : enfiler = append, défiler = pop(0)
-        # À COMPLÉTER
+        file: list[Noeud] = [racine]
+        while len(file) != 0:
+            courant = file.pop(0)
+            for position_voisine in self._labyrinthe.voisins(courant.get_position()):   
+                if position_voisine not in deja_dans_arbre:
+                    enfant = Noeud(position_voisine, courant)
+                    courant.ajouter_enfant(enfant)
+                    file.append(enfant)
+                    deja_dans_arbre.append(position_voisine)# la file du TD9-10 : enfiler = append, défiler = pop(0)
         return racine
 
     def chercher_sortie(self, racine: Noeud) -> Noeud | None:

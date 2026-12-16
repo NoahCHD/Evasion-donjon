@@ -104,7 +104,7 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** :
 - **Appris** :
 
-## Entrée 1.6 - 2026-12-16 - Classe Noeud (auteur : B)
+## Entrée 2.1 - 2026-12-16 - Classe Noeud (auteur : B)
 
 - **Objectif** : Comprendre le fonctionnement de la classe `Noeud` et compléter les méthodes `ajouter_enfant()` et `profondeur()`.
 - **Prompt** : 
@@ -126,7 +126,43 @@ Je veux d'abord les étapes générales, puis des indications sur les cas partic
 - **Vérifié** : J’ai lancé le test et obtenu une erreur dans `profondeur()`. L’erreur venait de l’appel récursif : il fallait appeler la méthode sur le parent avec `self._parent.profondeur()`.
 - **Appris** : J’ai compris qu’il faut appeler `profondeur()` sur le parent pour remonter vers la racine. Appeler la méthode sur `self` ne change pas de nœud, et lui passer le parent en argument provoque une erreur car la méthode n’attend pas cet argument.
 
-## Entrée 2.1 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
+## Entrée 2.2 - 2026-12-16 - Méthode voisins (auteur : A)
+
+- **Objectif** : Comprendre et coder `voisins()` dans `labyrinthe.py`.
+- **Prompt** (copier le prompt exact) :
+  ```
+  Aide-moi à comprendre et à coder moi-même uniquement la méthode voisins() dans labyrinthe.py.
+
+Ne me donne pas la méthode complète ni la solution tout de suite.
+Guide-moi une étape à la fois : pose une seule question ou donne un petit indice, puis attends ma réponse avant de continuer.
+
+La méthode doit renvoyer une liste de tuples (ligne, colonne) pour les cases voisines qui ne sont pas des murs. Aide-moi à réfléchir à :
+- comment séparer la position en ligne et colonne ;
+- comment parcourir les déplacements de DIRECTIONS ;
+- comment calculer les coordonnées voisines ;
+- comment vérifier les cases avec get_case() ;
+- comment ajouter les coordonnées accessibles et renvoyer la liste.
+
+Quand je propose du code, vérifie-le et explique les erreurs sans réécrire toute la méthode à ma place.
+  ```
+- **Résultat** : L’IA m’a guidé étape par étape pour parcourir les directions, calculer les coordonnées voisines, ignorer les murs et ajouter les autres positions à la liste. La méthode a ensuite été vérifiée sur quelques positions du niveau 1.
+- **Gardé / rejeté** :
+- **Vérifié** :
+- **Appris** :
+
+## Entrée 2.3 - 2026-12-16 - Construction de l'arbre (auteur : A)
+
+- **Objectif** : Comprendre et coder `construire_arbre()` dans `agent.py`.
+- **Prompt** (copier le prompt exact) :
+  ```
+  on passe a la classe agent avec la construction de l'arbre
+  ```
+- **Résultat** : L’IA m’a guidé étape par étape pour parcourir le labyrinthe avec une file, créer les nœuds enfants, les relier à leur parent et éviter les positions en double. Un test ciblé a vérifié la construction de l’arbre sur le niveau 2.
+- **Gardé / rejeté** :
+- **Vérifié** :
+- **Appris** :
+
+## Entrée 2.4 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
 
 - **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
 - **Difficulté rencontrée et comment je l'ai résolue** : J'ai eu du mal à écrire la gestion des dégâts de la méthode `subir_degats()` et à comprendre l'utilisation de `super()`, notamment pour la potion du Magicien. J'ai demandé à l'IA de m'expliquer ces notions, puis j'ai réalisé moi-même le codage.
