@@ -118,6 +118,7 @@ Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
 Pour l'auteur B : Elle m'a aidé à comprendre les méthodes à utiliser, à détailler les étapes des fonctions `combat()` et `entrer_case()`, à expliquer le fonctionnement de `super()`, à vérifier les tests à réaliser pour les héros, les combats et les cases.
 - Ce qu'elle a mal fait / ce qu'on a dû corriger : Pour l'auteur B : L'IA m'a surtout apporté des explications sur les méthodes à utiliser. Donc je n'ai pas eu besoin de corriger son code proposé, car elle ne m'en a pas fourni.
 
+
 ## Bilan du jalon 2 (fin du TD15-16)
 
 - Ce que l'IA nous a fait gagner :
