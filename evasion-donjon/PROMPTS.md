@@ -104,6 +104,28 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** :
 - **Appris** :
 
+## Entrée 1.6 - 2026-12-16 - Classe Noeud (auteur : B)
+
+- **Objectif** : Comprendre le fonctionnement de la classe `Noeud` et compléter les méthodes `ajouter_enfant()` et `profondeur()`.
+- **Prompt** : 
+Aide-moi à compléter uniquement les fonctions ajouter_enfant() et profondeur() dans le fichier noeud.py.
+
+Ne modifie pas le code et ne me donne pas directement les fonctions complètes. Je veux comprendre les étapes à suivre en français, à partir du cours.
+
+Règles à respecter :
+
+Utiliser uniquement les attributs déjà présents : _position, _parent et _enfants.
+Pour ajouter_enfant(), expliquer comment ajouter un nœud enfant à la liste _enfants.
+Pour profondeur(), expliquer comment calculer récursivement le nombre de pas depuis la racine.
+Ne modifie aucun autre fichier.
+Reste au niveau du cours : attributs, listes, conditions et récursion simple.
+Je veux d'abord les étapes générales, puis des indications sur les cas particuliers.
+
+- **Résultat** : L’IA m’a expliqué les étapes pour ajouter un enfant à la liste `_enfants` les étapes pour faire la focntion `profondeur` avec la récursion. Elle a aussi proposé un test pour vérifier la classe `Noeud`.
+- **Gardé / rejeté** : J’ai gardé les étapes expliquées par l’IA ainsi que le test proposé pour vérifier la classe.
+- **Vérifié** : J’ai lancé le test et obtenu une erreur dans `profondeur()`. L’erreur venait de l’appel récursif : il fallait appeler la méthode sur le parent avec `self._parent.profondeur()`.
+- **Appris** : J’ai compris qu’il faut appeler `profondeur()` sur le parent pour remonter vers la racine. Appeler la méthode sur `self` ne change pas de nœud, et lui passer le parent en argument provoque une erreur car la méthode n’attend pas cet argument.
+
 ## Entrée 2.1 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
 
 - **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
