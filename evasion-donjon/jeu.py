@@ -12,7 +12,7 @@ def combat(heros: Personnage, monstre: Personnage) -> bool:
     s'il est encore vivant, jusqu'à ce que l'un des deux meure. On affiche chaque coup.
     Retourne True si le héros a gagné.
     Pour un Guerrier, affichez le calcul de l'armure, par exemple :
-        Gobelin inflige 3 dégâts - 2 bloqués par l'armure = 1 PV perdus -> Conan (39/40 PV)
+    Gobelin inflige 3 dégâts - 2 bloqués par l'armure = 1 PV perdus -> Conan (39/40 PV)
     (isinstance(heros, Guerrier) dit si le héros est un Guerrier ; get_armure() donne son armure)."""
     print(f"*** {heros} affronte {monstre} ! ***")
     

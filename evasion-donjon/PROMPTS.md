@@ -104,17 +104,19 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** :
 - **Appris** :
 
-## Entrée 2 - AAAA-MM-JJ - Codé sans IA : ...
+## Entrée 2.1 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
 
-- **Ce que j'ai codé moi-même** :
-- **Difficulté rencontrée et comment je l'ai résolue** :
+- **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
+- **Difficulté rencontrée et comment je l'ai résolue** : J'ai eu du mal à écrire la gestion des dégâts de la méthode `subir_degats()` et à comprendre l'utilisation de `super()`, notamment pour la potion du Magicien. J'ai demandé à l'IA de m'expliquer ces notions, puis j'ai réalisé moi-même le codage.
 
 ---
 
 ## Bilan du jalon 1 (fin du TD13-14)
 
-- Ce que l'IA nous a fait gagner :
-- Ce qu'elle a mal fait / ce qu'on a dû corriger :
+- Ce que l'IA nous a fait gagner : 
+Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
+Pour l'auteur B : Elle m'a aidé à comprendre les méthodes à utiliser, à détailler les étapes des fonctions `combat()` et `entrer_case()`, à expliquer le fonctionnement de `super()`, à vérifier les tests à réaliser pour les héros, les combats et les cases.
+- Ce qu'elle a mal fait / ce qu'on a dû corriger : Pour l'auteur B : L'IA m'a surtout apporté des explications sur les méthodes à utiliser. Donc je n'ai pas eu besoin de corriger son code proposé, car elle ne m'en a pas fourni.
 
 ## Bilan du jalon 2 (fin du TD15-16)
 

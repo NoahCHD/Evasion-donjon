@@ -33,11 +33,4 @@ z (nord), q (ouest), s (sud), d (est), x (quitter)
 - `archer.py` implémente le héros Archer, dont les flèches peuvent toucher à distance ou servir à un coup de dague.
 - `magicien.py` implémente le héros Magicien, qui lance des boules de feu avec son mana ou utilise son bâton.
 - `monstre.py` définit les monstres, leur attaque aléatoire et le bestiaire reliant chaque symbole à ses caractéristiques.
-- `tests.py` contient les assertions permettant de vérifier les héros, les combats, les cases du labyrinthe et les éléments du jalon 2.
-- `agent.py` contient l'agent automatique du jalon 2 : recherche de chemins, déplacement et calcul des risques.
-- `noeud.py` représente un nœud de l'arbre utilisé par l'agent avec sa position, son parent et ses enfants.
-- `niveaux/niveau1.txt` décrit la carte du premier niveau avec murs, héros, sortie, potions et monstres.
-- `niveaux/niveau2.txt` décrit la carte du second niveau utilisée notamment pour tester l'agent.
-- `requirements.txt` liste les dépendances Python nécessaires au projet, principalement `colorama`.
-- `PROMPTS.md` conserve le journal des échanges significatifs avec l'IA et les bilans des jalons.
-- `AGENTS.md` donne à l'assistant IA les règles pédagogiques et le cadre d'intervention à respecter.
+- `tests.py` contient les assertions permettant de vérifier les héros, les combats, les cases du labyrinthe.
