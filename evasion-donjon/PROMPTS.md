@@ -97,7 +97,7 @@ collé au début de chaque conversation ChatGPT)
 - **Objectif** : Compléter la création du héros et la boucle de jeu manuelle dans `main.py`.
 - **Prompt** (copier le prompt exact) :
   ```
-  donne le reste pour main
+  donne le reste pour main (je reverrai apres le jalon 2)
   ```
 - **Résultat** : Implémentation de `choisir_heros()` et `jouer()` : choix du héros, affichage de la vue et des PV, déplacement, sortie, victoire et défaite. Correction de l’invite de saisie du nom.
 - **Gardé / rejeté** :
@@ -117,6 +117,10 @@ collé au début de chaque conversation ChatGPT)
 Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
 Pour l'auteur B : Elle m'a aidé à comprendre les méthodes à utiliser, à détailler les étapes des fonctions `combat()` et `entrer_case()`, à expliquer le fonctionnement de `super()`, à vérifier les tests à réaliser pour les héros, les combats et les cases.
 - Ce qu'elle a mal fait / ce qu'on a dû corriger : Pour l'auteur B : L'IA m'a surtout apporté des explications sur les méthodes à utiliser. Donc je n'ai pas eu besoin de corriger son code proposé, car elle ne m'en a pas fourni.
+
+-Pour l'auteur A : L'IA m'a aidé à comprendre et à tester les méthodes du labyrinthe. J'ai eu plus de difficulté avec cette partie, surtout avec le parcours de la grille et la méthode `decrire()`. Pour les classes Archer et Monstre, j'ai trouvé les explications et la création des tests plus faciles à suivre.
+
+-Pour l'auteur A : L'IA a parfois donné directement les solutions du labyrinthe et de `main.py`,par soucis de temps je vais apprendre à les écrire moi-même. Je dois reprendre ces méthodes et vérifier que je comprends le rôle de chaque ligne.
 
 
 ## Bilan du jalon 2 (fin du TD15-16)
