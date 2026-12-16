@@ -104,7 +104,7 @@ collé au début de chaque conversation ChatGPT)
 - **Vérifié** :
 - **Appris** :
 
-## Entrée 2.1 - 2026-12-16 - Classe Noeud (auteur : B)
+## Entrée 1.6 - 2026-12-16 - Classe Noeud (auteur : B)
 
 - **Objectif** : Comprendre le fonctionnement de la classe `Noeud` et compléter les méthodes `ajouter_enfant()` et `profondeur()`.
 - **Prompt** : 
@@ -126,7 +126,7 @@ Je veux d'abord les étapes générales, puis des indications sur les cas partic
 - **Vérifié** : J’ai lancé le test et obtenu une erreur dans `profondeur()`. L’erreur venait de l’appel récursif : il fallait appeler la méthode sur le parent avec `self._parent.profondeur()`.
 - **Appris** : J’ai compris qu’il faut appeler `profondeur()` sur le parent pour remonter vers la racine. Appeler la méthode sur `self` ne change pas de nœud, et lui passer le parent en argument provoque une erreur car la méthode n’attend pas cet argument.
 
-## Entrée 2.2 - 2026-12-16 - Méthode voisins (auteur : A)
+## Entrée 1.7 - 2026-12-16 - Méthode voisins (auteur : A)
 
 - **Objectif** : Comprendre et coder `voisins()` dans `labyrinthe.py`.
 - **Prompt** (copier le prompt exact) :
@@ -146,11 +146,12 @@ La méthode doit renvoyer une liste de tuples (ligne, colonne) pour les cases vo
 Quand je propose du code, vérifie-le et explique les erreurs sans réécrire toute la méthode à ma place.
   ```
 - **Résultat** : L’IA m’a guidé étape par étape pour parcourir les directions, calculer les coordonnées voisines, ignorer les murs et ajouter les autres positions à la liste. La méthode a ensuite été vérifiée sur quelques positions du niveau 1.
+  ```
 - **Gardé / rejeté** :
 - **Vérifié** :
 - **Appris** :
 
-## Entrée 1.7 - 2026-12-16 - Fonction chercher_sortie (auteur : B)
+## Entrée 1.8 - 2026-12-16 - Fonction chercher_sortie (auteur : B)
 
 - **Objectif** : Comprendre et compléter moi-même la fonction `chercher_sortie()` dans `agent.py` avec un parcours en largeur.
 - **Prompt** (copier le prompt exact) :
@@ -162,7 +163,7 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 - **Vérifié** : La fonction a été relue pour repérer les erreurs. 
 - **Appris** : J’ai eu du mal à comprendre ce qu’était la « file » dans le parcours en largeur : ce n’est pas un fichier, mais une liste de nœuds en attente. J’ai aussi dû clarifier pourquoi `while file != []` permet de s’arrêter quand la liste est vide, contrairement à `file is not None`, et où accéder au labyrinthe pour lire une case. 
 
-## Entrée 2.3 - 2026-12-16 - Construction de l'arbre (auteur : A)
+## Entrée 1.9 - 2026-12-16 - Construction de l'arbre (auteur : A)
 
 - **Objectif** : Comprendre et coder `construire_arbre()` dans `agent.py`.
 - **Prompt** (copier le prompt exact) :
@@ -174,7 +175,23 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 - **Vérifié** :
 - **Appris** :
 
-## Entrée 2.4 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
+## Entrée 1.10 - 2026-12-16 - Fonction suivre (auteur : B)
+
+- **Objectif** : Comprendre et écrire la fonction `suivre()` dans `agent.py` pour faire parcourir à l’agent un chemin dans le labyrinthe.
+- **Prompt** (copier le prompt exact) :
+  Aide-moi à comprendre comment compléter uniquement la fonction `suivre()` dans `agent .py`. Explique-moi les étapes en détail, une à la fois, sans modifier aucun fichier et sans écrire le code de la fonction.
+
+  La fonction reçoit une liste de positions représentant un chemin. Elle doit faire avancer le héros sur ce chemin en respectant les règles du jeu, afficher la carte à chaque étape et s’arrêter si le héros meurt ou atteint la sortie.
+
+  Pose-moi une question ou donne-moi un petit indice à la fois, puis attends ma réponse. Ne me donne pas la fonction complète ni des lignes de code à recopier. À la fin, propose des idées de tests simples sans écrire leur code.
+  ```
+
+- **Résultat** : J’ai écrit la fonction moi-même en suivant les étapes. Elle parcourt les positions du chemin, fait entrer le héros dans chaque case, affiche la carte et s’arrête si le héros meurt ou atteint la sortie.
+- **Gardé / rejeté** : J’ai gardé les explications et écarté certains noms de variables proposés. J’ai écrit la fonction moi-même en suivant les étapes.
+- **Vérifié** : J’ai relu la fonction pour repérer les erreurs, mais je ne l’ai pas testée.
+- **Appris** : J’ai un peu mieux compris quand il faut passer une variable lors de l’appel d’une fonction.
+
+## Entrée 2.1 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
 
 - **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
 - **Difficulté rencontrée et comment je l'ai résolue** : J'ai eu du mal à écrire la gestion des dégâts de la méthode `subir_degats()` et à comprendre l'utilisation de `super()`, notamment pour la potion du Magicien. J'ai demandé à l'IA de m'expliquer ces notions, puis j'ai réalisé moi-même le codage.
@@ -186,10 +203,9 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 - Ce que l'IA nous a fait gagner : 
 Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
 Pour l'auteur B : Elle m'a aidé à comprendre les méthodes à utiliser, à détailler les étapes des fonctions `combat()` et `entrer_case()`, à expliquer le fonctionnement de `super()`, à vérifier les tests à réaliser pour les héros, les combats et les cases.
-- Ce qu'elle a mal fait / ce qu'on a dû corriger : Pour l'auteur B : L'IA m'a surtout apporté des explications sur les méthodes à utiliser. Donc je n'ai pas eu besoin de corriger son code proposé, car elle ne m'en a pas fourni.
-
 -Pour l'auteur A : L'IA m'a aidé à comprendre et à tester les méthodes du labyrinthe. J'ai eu plus de difficulté avec cette partie, surtout avec le parcours de la grille et la méthode `decrire()`. Pour les classes Archer et Monstre, j'ai trouvé les explications et la création des tests plus faciles à suivre.
 
+- Ce qu'elle a mal fait / ce qu'on a dû corriger : Pour l'auteur B : L'IA m'a surtout apporté des explications sur les méthodes à utiliser. Donc je n'ai pas eu besoin de corriger son code proposé, car elle ne m'en a pas fourni.
 -Pour l'auteur A : L'IA a parfois donné directement les solutions du labyrinthe et de `main.py`,par soucis de temps je vais apprendre à les écrire moi-même. Je dois reprendre ces méthodes et vérifier que je comprends le rôle de chaque ligne.
 
 
