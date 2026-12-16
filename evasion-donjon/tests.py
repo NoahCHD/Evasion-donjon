@@ -147,9 +147,9 @@ print("Noeud : OK")
 
 # Jalon 2 : enlever les # devant les lignes suivantes
 # print("Jalon 2")
-# from labyrinthe import Labyrinthe
-# from agent import Agent
-# agent = Agent(Guerrier("Agent", 40, 6), Labyrinthe("niveaux/niveau2.txt"))
+from labyrinthe import Labyrinthe
+from agent import Agent
+agent = Agent(Guerrier("Agent", 40, 6), Labyrinthe("niveaux/niveau2.txt"))
 # if agent.pertes_au_pire("D") != 35:
 #     print("KO")
 # sortie = agent.chercher_sortie(agent.construire_arbre())
@@ -157,6 +157,16 @@ print("Noeud : OK")
 #     print("KO")
 # if len(agent.plus_court_chemin()) - 1 != 20:      # 20 pas
 #     print("KO")
+
+# TEST CREATION ARBRE
+labyrinthe = Labyrinthe("niveaux/niveau2.txt")
+agent = Agent(Guerrier("Agent", 40, 6), labyrinthe)
+racine = agent.construire_arbre()
+
+assert racine.get_position() == labyrinthe.get_depart()
+assert racine.get_parent() is None
+print("Construction de l'arbre : OK")
+
 
 print("Fin des tests. Se sont-ils tous bien passés ???")
 
