@@ -1,6 +1,6 @@
 # L'Évasion du Donjon
 
-Projet de Noah CHARDAC (A) et Zoé fays (B) - TD13-16 Structures de données & Algorithmique, EIGSI
+Projet de Noah CHARDAC (A) 50% et Zoé fays (B) 50%- TD13-16 Structures de données & Algorithmique, EIGSI
 
 ## Le jeu
 Vous êtes enfermés dans un donjon. Pour en sortir, votre héros (un guerrier, un archer ou un magicien) doit traverser un labyrinthe peuplé de gobelins, de squelettes et de dragons.
@@ -33,4 +33,7 @@ z (nord), q (ouest), s (sud), d (est), x (quitter)
 - `archer.py` implémente le héros Archer, dont les flèches peuvent toucher à distance ou servir à un coup de dague.
 - `magicien.py` implémente le héros Magicien, qui lance des boules de feu avec son mana ou utilise son bâton.
 - `monstre.py` définit les monstres, leur attaque aléatoire et le bestiaire reliant chaque symbole à ses caractéristiques.
-- `tests.py` contient les assertions permettant de vérifier les héros, les combats, les cases du labyrinthe.
+- `noeud.py` définit un nœud de l'arbre des chemins, avec sa position, son parent et ses enfants.
+- `agent.py` construit l'arbre des chemins, recherche le plus court chemin jusqu'à la sortie et le fait suivre par l'agent.
+- `niveaux/niveau1.txt` et `niveaux/niveau2.txt` contiennent les cartes des deux labyrinthes.
+- `tests.py` contient des assertions pour vérifier les nœuds et la construction de l'arbre de l'agent, ainsi que des exemples de tests du jalon 1 qui sont commentés.
