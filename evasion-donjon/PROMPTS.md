@@ -186,10 +186,10 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
   Pose-moi une question ou donne-moi un petit indice à la fois, puis attends ma réponse. Ne me donne pas la fonction complète ni des lignes de code à recopier. À la fin, propose des idées de tests simples sans écrire leur code.
   ```
 
-- **Résultat** : J’ai écrit la fonction moi-même en suivant les étapes. Elle parcourt les positions du chemin, fait entrer le héros dans chaque case, affiche la carte et s’arrête si le héros meurt ou atteint la sortie.
+- **Résultat** : : L’IA m’a guidée étape par étape pour parcourir le chemin, faire entrer le héros dans chaque case avec entrer_case(), afficher la carte et arrêter le suivi si le héros meurt ou atteint la sortie. J’ai écrit la fonction moi-même, puis l’IA m’a aidée à repérer les points à corriger.
 - **Gardé / rejeté** : J’ai gardé les explications et écarté certains noms de variables proposés. J’ai écrit la fonction moi-même en suivant les étapes.
-- **Vérifié** : J’ai relu la fonction pour repérer les erreurs, mais je ne l’ai pas testée.
-- **Appris** : J’ai un peu mieux compris quand il faut passer une variable lors de l’appel d’une fonction.
+- **Vérifié** : L'IA a relu la fonction pour repérer les erreurs, mais je ne l’ai pas testée.
+- **Appris** : J’ai mieux compris qu’il faut vérifier quels arguments une fonction attend avant de l’appeler
 
 ## Entrée 2.1 - 2026-12-16 - Codé sans IA : Guerrier et Magicien (auteur : B)
 
