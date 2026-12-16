@@ -28,8 +28,21 @@ class Agent:
         """Parcours en largeur de l'arbre, comme affichage_largeur() au TD9-10, mais au lieu d'afficher
         chaque nœud, on s'arrête au premier nœud qui est sur la SORTIE et on le retourne.
         None si la sortie n'est pas dans l'arbre."""
-        # À COMPLÉTER
-        pass
+        file = [racine]
+        while file != [] :
+            noeud = file.pop(0)
+            position = noeud.get_position()
+            ligne, colonne = position
+            contenu = self._labyrinthe.get_case(ligne, colonne)
+            if contenu == SORTIE:
+                return noeud
+            for enfant in noeud.get_enfants():
+                file.append(enfant)
+        return None
+            
+
+
+
 
     def plus_court_chemin(self) -> list[tuple[int, int]]:
         """Construit l'arbre, cherche le nœud de la sortie, puis remonte de parent en parent

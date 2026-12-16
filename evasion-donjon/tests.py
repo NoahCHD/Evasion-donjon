@@ -5,6 +5,8 @@ from archer import Archer
 from monstre import Monstre
 from jeu import combat, entrer_case
 from noeud import Noeud
+from agent import Agent
+from labyrinthe import SORTIE, VIDE
 
 # TEST JALON 1 #
 '''
@@ -141,6 +143,8 @@ assert racine.get_enfants() == [enfant]
 assert enfant.get_enfants() == [petit_fils]
 
 print("Noeud : OK")
+
+
 # Jalon 2 : enlever les # devant les lignes suivantes
 # print("Jalon 2")
 # from labyrinthe import Labyrinthe

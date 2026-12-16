@@ -121,7 +121,7 @@ Ne modifie aucun autre fichier.
 Reste au niveau du cours : attributs, listes, conditions et récursion simple.
 Je veux d'abord les étapes générales, puis des indications sur les cas particuliers.
 
-- **Résultat** : L’IA m’a expliqué les étapes pour ajouter un enfant à la liste `_enfants` les étapes pour faire la focntion `profondeur` avec la récursion. Elle a aussi proposé un test pour vérifier la classe `Noeud`.
+- **Résultat** : L’IA m’a expliqué les étapes pour ajouter un enfant à la liste `_enfants` les étapes pour faire la fonction `profondeur` avec la récursion. Elle a aussi proposé un test pour vérifier la classe `Noeud`.
 - **Gardé / rejeté** : J’ai gardé les étapes expliquées par l’IA ainsi que le test proposé pour vérifier la classe.
 - **Vérifié** : J’ai lancé le test et obtenu une erreur dans `profondeur()`. L’erreur venait de l’appel récursif : il fallait appeler la méthode sur le parent avec `self._parent.profondeur()`.
 - **Appris** : J’ai compris qu’il faut appeler `profondeur()` sur le parent pour remonter vers la racine. Appeler la méthode sur `self` ne change pas de nœud, et lui passer le parent en argument provoque une erreur car la méthode n’attend pas cet argument.
