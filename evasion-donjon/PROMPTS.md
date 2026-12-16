@@ -167,6 +167,18 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 - **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
 - **Difficulté rencontrée et comment je l'ai résolue** : J'ai eu du mal à écrire la gestion des dégâts de la méthode `subir_degats()` et à comprendre l'utilisation de `super()`, notamment pour la potion du Magicien. J'ai demandé à l'IA de m'expliquer ces notions, puis j'ai réalisé moi-même le codage.
 
+## Entrée 1.7 - 2026-12-16 - Fonction chercher_sortie (auteur : B)
+
+- **Objectif** : Comprendre et compléter moi-même la fonction `chercher_sortie()` dans `agent.py` avec un parcours en largeur.
+- **Prompt** (copier le prompt exact) :
+  ```
+  Aide-moi à compléter uniquement `chercher_sortie()` dans `agent.py`. Explique les étapes d’un parcours en largeur pour afficher le premier nœud situé sur la sortie et le retourner, ou retourner `None` si elle n'est pas dans l'arbre. Ne modifie pas le fichier et ne donne pas le code complet : je veux seulement comprendre la démarche.
+  ```
+- **Résultat** : L’IA m’a guidée étape par étape pour construire la file à partir de la racine, retirer le premier nœud, vérifier si sa case est la sortie et ajouter ses enfants à la file. J’ai écrit la fonction moi-même, puis l’IA m’a indiqué les problèmes à corriger et a confirmé que ma nouvelle version suivait le parcours en largeur.
+- **Gardé / rejeté** : J’ai gardé les explications étape par étape et j’ai écrit la fonction moi-même en suivant ces étapes.
+- **Vérifié** : La fonction a été relue pour repérer les erreurs. 
+- **Appris** : J’ai eu du mal à comprendre ce qu’était la « file » dans le parcours en largeur : ce n’est pas un fichier, mais une liste de nœuds en attente. J’ai aussi dû clarifier pourquoi `while file != []` permet de s’arrêter quand la liste est vide, contrairement à `file is not None`, et où accéder au labyrinthe pour lire une case. 
+
 ---
 
 ## Bilan du jalon 1 (fin du TD13-14)
