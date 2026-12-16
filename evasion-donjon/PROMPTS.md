@@ -167,6 +167,24 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 - **Ce que j'ai codé moi-même** : J'ai complété les classes Guerrier et Magicien.
 - **Difficulté rencontrée et comment je l'ai résolue** : J'ai eu du mal à écrire la gestion des dégâts de la méthode `subir_degats()` et à comprendre l'utilisation de `super()`, notamment pour la potion du Magicien. J'ai demandé à l'IA de m'expliquer ces notions, puis j'ai réalisé moi-même le codage.
 
+## Entrée 2.5 - 2026-12-16 - Chemin le plus court (auteur : A)
+
+- **Objectif** : Compléter `plus_court_chemin()` dans `agent.py` en reconstruisant le chemin de la sortie jusqu'au départ.
+- **Prompt** (copier le prompt exact) :
+  ```
+  Compléter
+  plus_court_chemin() -> list[tuple[int, int]] : qui construire l’arbre, puis
+  cherche le nœud de la sortie, puis remonter de parent en parent jusqu'à la racine, en ajoutant à chaque fois
+  au début de la liste (avec
+  insert(0, ...) à retourner la case correspondante au nœud. Vérifier que la
+  longueur du chemin est bien égale à la profondeur du nœud de la sortie, avant de retourner la liste
+  correspondant au chemin (c’est à dire constitué des cases successives). c bon on a la calsse de la question 4 normalement on peut passer a plus court chemin toujours pareil
+  ```
+- **Résultat** : L’IA a guidé la réflexion étape par étape sur le retour d’une liste vide si aucune sortie n’est trouvée, la remontée par les parents et l’insertion des positions au début. Elle a ensuite complété la méthode à ma demande. Un test sur le niveau 2 a vérifié un chemin de 21 positions, soit 20 déplacements.
+- **Gardé / rejeté** :
+- **Vérifié** :
+- **Appris** :
+
 ---
 
 ## Bilan du jalon 1 (fin du TD13-14)
