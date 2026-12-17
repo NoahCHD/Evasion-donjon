@@ -53,7 +53,6 @@ def entrer_case(heros: Personnage, labyrinthe: Labyrinthe, position: tuple[int, 
     - sinon (couloir, sortie) : il entre."""
     l, c = position
     case = labyrinthe.get_case(l, c)
-    # À COMPLÉTER
     if case == MUR :
         # Un mur bloque le déplacement.
         print("Aïe, un mur !")
