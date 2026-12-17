@@ -167,6 +167,10 @@ assert racine.get_position() == labyrinthe.get_depart()
 assert racine.get_parent() is None
 print("Construction de l'arbre : OK")
 
+# Démonstration visuelle facultative : décommenter pour voir le héros avancer sur la carte.
+#labyrinthe_demo = Labyrinthe("niveaux/niveau2.txt")
+#agent_demo = Agent(Guerrier("Demo", 100, 50), labyrinthe_demo)
+#chemin_demo = agent_demo.plus_court_chemin()
+#agent_demo.suivre(chemin_demo, pause=0.3)
 
 print("Fin des tests. Se sont-ils tous bien passés ???")
-
