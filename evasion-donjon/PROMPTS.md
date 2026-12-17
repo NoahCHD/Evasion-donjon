@@ -98,8 +98,9 @@ collé au début de chaque conversation ChatGPT)
 - **Objectif** : Compléter la création du héros et la boucle de jeu manuelle dans `main.py`.
 - **Prompt** (copier le prompt exact) :
   ```
-- **Résultat** : Après avoir d’abord demandé un accompagnement par questions, j’ai finalement demandé le reste du code. L’IA a complété `choisir_heros()` et `jouer()` : choix du héros, affichage de la vue et des PV, déplacement, sortie, victoire et défaite. Elle a aussi corrigé l’invite de saisie du nom. J’ai ensuite précisé que je voulais reprendre la boucle moi-même plus tard, car l’IA m’avait donné la solution.
-  ---
+  il faut faire la main tu peux me poser quelques question pour m'aider a remplir
+  ```
+- **Résultat** : L’IA m’a d’abord guidé sur les premières étapes, puis m’a montré le reste de `main.py` à ma demande : création du héros et boucle de déplacement, avec l’affichage, la victoire, la défaite et la possibilité de quitter. La syntaxe et les tests ont été vérifiés. J’ai ensuite dit que je voulais reprendre cette partie pour mieux la comprendre et pouvoir la refaire moi-même.
 - **Gardé / rejeté** :
 - **Vérifié** :
 - **Appris** :
