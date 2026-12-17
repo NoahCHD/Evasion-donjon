@@ -108,6 +108,7 @@ collé au début de chaque conversation ChatGPT)
 
 - **Objectif** : Comprendre le fonctionnement de la classe `Noeud` et compléter les méthodes `ajouter_enfant()` et `profondeur()`.
 - **Prompt** : 
+```
 Aide-moi à compléter uniquement les fonctions ajouter_enfant() et profondeur() dans le fichier noeud.py.
 
 Ne modifie pas le code et ne me donne pas directement les fonctions complètes. Je veux comprendre les étapes à suivre en français, à partir du cours.
@@ -120,7 +121,7 @@ Pour profondeur(), expliquer comment calculer récursivement le nombre de pas de
 Ne modifie aucun autre fichier.
 Reste au niveau du cours : attributs, listes, conditions et récursion simple.
 Je veux d'abord les étapes générales, puis des indications sur les cas particuliers.
-
+```
 - **Résultat** : L’IA m’a expliqué les étapes pour ajouter un enfant à la liste `_enfants` les étapes pour faire la fonction `profondeur` avec la récursion. Elle a aussi proposé un test pour vérifier la classe `Noeud`.
 - **Gardé / rejeté** : J’ai gardé les étapes expliquées par l’IA ainsi que le test proposé pour vérifier la classe.
 - **Vérifié** : J’ai lancé le test et obtenu une erreur dans `profondeur()`. L’erreur venait de l’appel récursif : il fallait appeler la méthode sur le parent avec `self._parent.profondeur()`.
@@ -179,6 +180,7 @@ Quand je propose du code, vérifie-le et explique les erreurs sans réécrire to
 
 - **Objectif** : Comprendre et écrire la fonction `suivre()` dans `agent.py` pour faire parcourir à l’agent un chemin dans le labyrinthe.
 - **Prompt** (copier le prompt exact) :
+  ```
   Aide-moi à comprendre comment compléter uniquement la fonction `suivre()` dans `agent .py`. Explique-moi les étapes en détail, une à la fois, sans modifier aucun fichier et sans écrire le code de la fonction.
 
   La fonction reçoit une liste de positions représentant un chemin. Elle doit faire avancer le héros sur ce chemin en respectant les règles du jeu, afficher la carte à chaque étape et s’arrêter si le héros meurt ou atteint la sortie.
