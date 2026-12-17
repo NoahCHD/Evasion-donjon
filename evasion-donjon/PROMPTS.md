@@ -247,7 +247,10 @@ Pour l'auteur B : Elle m'a aidé à comprendre les méthodes à utiliser, à dé
 ## Bilan du jalon 2 (fin du TD15-16)
 
 - Ce que l'IA nous a fait gagner :
-Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
+Auteur B : Elle nous a aidés à remplir les entrées du fichiers `PROMPTS.md`.
  Pour l'auteur B, l’IA m’a aidé à comprendre le fonctionnement des fonctions plus rapidement vu qu'elle m’expliquait chaque étape, ce qui me guidait dans mon travail ; je n’avais ensuite plus qu’à écrire le code moi-même.
+
+Auteur A : Elle m'a aidé a construire les fonctions voisin, chemin le plus court j'avais du mal sur certains aspect du code et j'ai réussi a visualiser et mieux comprendre grace à elle. 
 - Ce qu'elle a mal fait / ce qu'on a dû corriger :
+Parfois je lui demandé d'ajouter des tests dans le code pour voir le résultat de notre code alors qu'il en existait déjà (c'est aussi ma faute j'aurai du mieux observer mais je pensais qu'elle pouvait voir le doublon)
 
