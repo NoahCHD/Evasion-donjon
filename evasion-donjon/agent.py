@@ -18,17 +18,21 @@ class Agent:
         """Construit l'arbre des chemins, niveau par niveau, à partir du départ (la racine).
         Chaque case n'apparaît qu'UNE fois dans l'arbre (voir le pseudo-code dans le sujet).
         Étape 6 : les cases dont le symbole est dans `eviter` sont traitées comme des murs."""
+        # Le départ forme la racine ; la liste garde la trace des positions déjà ajoutées.
         racine = Noeud(self._labyrinthe.get_depart())
         deja_dans_arbre: list[tuple[int, int]] = [racine.get_position()]
         file: list[Noeud] = [racine]
+
+        # Explore les cases par niveaux grâce à une file FIFO.
         while len(file) != 0:
             courant = file.pop(0)
-            for position_voisine in self._labyrinthe.voisins(courant.get_position()):   
+            for position_voisine in self._labyrinthe.voisins(courant.get_position()):
                 if position_voisine not in deja_dans_arbre:
+                    # Chaque nouvelle case devient un enfant du nœud depuis lequel on l'a découverte.
                     enfant = Noeud(position_voisine, courant)
                     courant.ajouter_enfant(enfant)
                     file.append(enfant)
-                    deja_dans_arbre.append(position_voisine)# la file du TD9-10 : enfiler = append, défiler = pop(0)
+                    deja_dans_arbre.append(position_voisine)
         return racine
 
     def chercher_sortie(self, racine: Noeud) -> Noeud | None:
@@ -57,17 +61,20 @@ class Agent:
     def plus_court_chemin(self) -> list[tuple[int, int]]:
         """Construit l'arbre, cherche le nœud de la sortie, puis remonte de parent en parent
         jusqu'à la racine. Retourne la liste des positions, du départ à la sortie ([] si pas de chemin)."""
+        # Construit l'arbre puis récupère le nœud de sortie trouvé par le parcours en largeur.
         racine = self.construire_arbre()
         sortie = self.chercher_sortie(racine)
         if sortie is None:
             return []
 
+        # Remonte vers la racine ; insert(0, ...) remet les positions dans l'ordre départ-sortie.
         chemin: list[tuple[int, int]] = []
         courant: Noeud | None = sortie
         while courant is not None:
             chemin.insert(0, courant.get_position())
             courant = courant.get_parent()
 
+        # La profondeur compte les déplacements ; le chemin contient aussi la position de départ.
         assert len(chemin) - 1 == sortie.profondeur()
         return chemin
 
@@ -76,7 +83,7 @@ class Agent:
         en affichant toute la carte à chaque pas (time.sleep(pause) pour avoir le temps de voir).
         S'arrête si le héros meurt ou atteint la sortie."""
         position = self._labyrinthe.get_depart()
-        # Le chemin commence au départ : le héros s'y trouve déjà.
+        # Le chemin commence au départ : le héros s'y trouve déjà, donc on démarre à l'étape suivante.
         cpt = 1
         while cpt < len(chemin):
             if self._heros.est_vivant():
