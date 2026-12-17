@@ -86,6 +86,7 @@ collé au début de chaque conversation ChatGPT)
 - **Objectif** : Compléter les méthodes restantes du labyrinthe pour l’étape 2.
 - **Prompt** (copier le prompt exact) :
   ```
+  Voici les consignes de l’étape 2 pour la classe Labyrinthe. Je dois compléter les méthodes moi-même. Aide-moi à avancer en me posant des questions, sans me donner toute la solution d’un coup.
   ```
 - **Résultat** : Complétion de `vider_case()`, `decrire()` et `afficher()` dans `labyrinthe.py`. `voisins()` du jalon 2 est restée inchangée. Les vérifications ciblées de l’étape 2 et la syntaxe ont été testées.
 - **Gardé / rejeté** :
@@ -97,9 +98,8 @@ collé au début de chaque conversation ChatGPT)
 - **Objectif** : Compléter la création du héros et la boucle de jeu manuelle dans `main.py`.
 - **Prompt** (copier le prompt exact) :
   ```
-  donne le reste pour main (je reverrai apres le jalon 2)
-  ```
-- **Résultat** : Implémentation de `choisir_heros()` et `jouer()` : choix du héros, affichage de la vue et des PV, déplacement, sortie, victoire et défaite. Correction de l’invite de saisie du nom.
+- **Résultat** : Après avoir d’abord demandé un accompagnement par questions, j’ai finalement demandé le reste du code. L’IA a complété `choisir_heros()` et `jouer()` : choix du héros, affichage de la vue et des PV, déplacement, sortie, victoire et défaite. Elle a aussi corrigé l’invite de saisie du nom. J’ai ensuite précisé que je voulais reprendre la boucle moi-même plus tard, car l’IA m’avait donné la solution.
+  ---
 - **Gardé / rejeté** :
 - **Vérifié** :
 - **Appris** :
